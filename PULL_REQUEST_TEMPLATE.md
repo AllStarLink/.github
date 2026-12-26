@@ -1,6 +1,5 @@
 # PR Description
-
-Replace this with your PR request information
+<!-- Replace this with your PR request information -->
 
 ---
 
